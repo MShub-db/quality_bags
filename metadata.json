@@ -1,0 +1,6 @@
+{
+  "name": "Quality Bags",
+  "description": "11-year-old retail bag shop in Rajwada, Indore. Ladies' handbags, office & laptop bags, school & college bags, travel luggage, backpacks, gym bags, and sling bags at reasonable prices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
